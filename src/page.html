@@ -16,7 +16,7 @@ html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--cafe)}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
@@ -317,9 +317,9 @@ section{padding-block:clamp(72px,10vw,136px)}
 <main id="inicio">
   <section class="hero" aria-label="Apresentação">
     <div class="slides" id="slides">
-      <div class="slide on" data-cap="Vista aérea da chácara"><img src="img/hero-aerea.webp" alt="Vista aérea da Chácara Canto do Dêga, com salão, piscina e bosque" fetchpriority="high"></div>
-      <div class="slide" data-cap="A piscina ao amanhecer"><img src="img/hero-piscina.webp" alt="Piscina e casa de hóspedes com raios de sol ao amanhecer" loading="lazy"></div>
-      <div class="slide" data-cap="O gramado ao entardecer"><img src="img/hero-entardecer.webp" alt="Gramado arborizado e casa principal ao entardecer" loading="lazy"></div>
+      <div class="slide on" data-cap="Vista aérea da chácara"><img src="img/hero-aerea.webp" width="1347" height="1060" alt="Vista aérea da Chácara Canto do Dêga, com salão, piscina e bosque" fetchpriority="high"></div>
+      <div class="slide" data-cap="A piscina ao amanhecer"><img src="img/hero-piscina.webp" width="1200" height="1200" alt="Piscina e casa de hóspedes com raios de sol ao amanhecer" loading="lazy"></div>
+      <div class="slide" data-cap="O gramado ao entardecer"><img src="img/hero-entardecer.webp" width="1440" height="1080" alt="Gramado arborizado e casa principal ao entardecer" loading="lazy"></div>
     </div>
     <div class="frame" aria-hidden="true"></div>
     <div class="wrap">
@@ -327,7 +327,7 @@ section{padding-block:clamp(72px,10vw,136px)}
       <div class="orn rise" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 0 L9 7 L7 14 L5 7Z" fill="currentColor"/></svg></div>
       <h1 class="rise d1"><small>Chácara</small>Canto do Dêga</h1>
       <p class="tag rise d2">Casamentos, 15 anos e celebrações para até 400 convidados, em meio à natureza.</p>
-      <div class="rating rise d2"><b>4,7</b><span class="stars" aria-hidden="true">★★★★★</span><span>66 avaliações no Google</span></div>
+      <div class="rating rise d2"><b>4,7</b><span class="stars" aria-hidden="true">★★★★★</span><span>nota média no Google</span></div>
       <div class="hero-cta rise d3">
         <a class="btn btn-gold js-wa" href="https://wa.me/5542999829019" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Consultar data</a>
         <a class="btn btn-line" href="#espacos">Conhecer o espaço</a>
@@ -344,7 +344,7 @@ section{padding-block:clamp(72px,10vw,136px)}
     <div class="wrap">
       <div class="fact"><b>400</b><span>convidados</span></div>
       <div class="fact"><b>4,7</b><span>nota no Google</span></div>
-      <div class="fact"><b>66</b><span>avaliações de clientes</span></div>
+      <div class="fact"><b>+60</b><span>avaliações de clientes</span></div>
       <div class="fact"><b>1</b><span>chácara inteira para o seu evento</span></div>
     </div>
   </section>
@@ -359,8 +359,8 @@ section{padding-block:clamp(72px,10vw,136px)}
         <p class="sig">Sandra &amp; Dêga</p>
       </div>
       <figure class="story-media" style="margin:0">
-        <img class="main" src="img/cerimonia.webp" alt="Cerimônia de casamento no jardim, sob as árvores" loading="lazy">
-        <img class="inset" src="img/balanco.webp" alt="Balanço de madeira na varanda" loading="lazy">
+        <img class="main" src="img/cerimonia.webp" width="1440" height="1440" alt="Cerimônia de casamento no jardim, sob as árvores" loading="lazy">
+        <img class="inset" src="img/balanco.webp" width="1440" height="1440" alt="Balanço de madeira na varanda" loading="lazy">
         <figcaption>Cerimônia no jardim</figcaption>
       </figure>
     </div>
@@ -368,25 +368,25 @@ section{padding-block:clamp(72px,10vw,136px)}
     <div class="wrap">
       <ol class="timeline" aria-label="Linha do tempo da chácara">
         <li>
-          <img src="img/hist-2010.webp" alt="Vista do alto da casa principal e do gramado da chácara" loading="lazy">
+          <img src="img/hist-2010.webp" width="960" height="720" alt="Vista do alto da casa principal e do gramado da chácara" loading="lazy">
           <span class="year">2010</span>
           <h3>A chácara chega</h3>
           <p>Conseguimos adquirir a chácara e o sonho cresceu. O lugar era usado para outros fins, estava inacabado e muito rústico.</p>
         </li>
         <li>
-          <img src="img/hist-obra.webp" alt="Campo de vôlei e futebol no gramado da chácara" loading="lazy">
+          <img src="img/hist-obra.webp" width="1600" height="1200" alt="Campo de vôlei e futebol no gramado da chácara" loading="lazy">
           <span class="year">Ano a ano</span>
           <h3>Muito trabalho e dedicação</h3>
           <p>Com o apoio de amigos e familiares, o milharal virou campo de futebol, o tanque de cimento virou piscina e o depósito virou 10 apartamentos. O salão ganhou piso, iluminação e janelas de vidro.</p>
         </li>
         <li>
-          <img src="img/hist-primeiro.webp" alt="Cerimônia montada no gramado, com cadeiras brancas" loading="lazy">
+          <img src="img/hist-primeiro.webp" width="1600" height="777" alt="Cerimônia montada no gramado, com cadeiras brancas" loading="lazy">
           <span class="year">O primeiro evento</span>
           <h3>O casamento da nossa filha</h3>
           <p>Quando ela decidiu se casar e chamar parentes e amigos, escolhemos fazer a festa aqui, simples e aconchegante. Depois dela vieram muitas outras.</p>
         </li>
         <li>
-          <img src="img/hist-hoje.webp" alt="Salão de festas montado com mesas redondas e flores" loading="lazy">
+          <img src="img/hist-hoje.webp" width="1600" height="1200" alt="Salão de festas montado com mesas redondas e flores" loading="lazy">
           <span class="year">Hoje</span>
           <h3>Um lugar de paz e amor</h3>
           <p>Dividimos nossa alegria com tantas pessoas que sonham e escolhem o Canto do Dêga. Seguimos melhorando, com fé, amor e união, certos de que Deus é nosso alicerce e guia.</p>
@@ -394,7 +394,7 @@ section{padding-block:clamp(72px,10vw,136px)}
       </ol>
 
       <figure class="team">
-        <img src="img/equipe.webp" alt="Família e equipe da Chácara Canto do Dêga reunidas" loading="lazy">
+        <img src="img/equipe.webp" width="1600" height="1200" alt="Família e equipe da Chácara Canto do Dêga reunidas" loading="lazy">
         <figcaption>
           <span class="kicker">Quem recebe você</span>
           <p>A família e a equipe que cuidam de cada detalhe do seu evento, do primeiro contato até o último convidado ir embora.</p>
@@ -414,23 +414,23 @@ section{padding-block:clamp(72px,10vw,136px)}
       </div>
       <div class="ev-grid">
         <a class="ev a js-wa" data-msg="Casamento" href="https://wa.me/5542999829019" target="_blank" rel="noopener">
-          <img src="img/casamento.webp" alt="Noivos abraçados no jardim da chácara" loading="lazy">
+          <img src="img/casamento.webp" width="854" height="854" alt="Noivos abraçados no jardim da chácara" loading="lazy">
           <div><h3>Casamentos</h3><p>Cerimônia ao ar livre sob as árvores e recepção no salão, sem os convidados precisarem trocar de lugar.</p><span class="more">Consultar datas →</span></div>
         </a>
         <a class="ev b js-wa" data-msg="Festa de 15 anos" href="https://wa.me/5542999829019" target="_blank" rel="noopener">
-          <img src="img/debutante.webp" alt="Debutante com letreiro luminoso de 15 anos" loading="lazy">
+          <img src="img/debutante.webp" width="1080" height="1350" alt="Debutante com letreiro luminoso de 15 anos" loading="lazy">
           <div><h3>15 anos</h3><p>Pista, iluminação e cenário para a noite que ela vai lembrar.</p><span class="more">Consultar datas →</span></div>
         </a>
         <a class="ev c js-wa" data-msg="Confraternização de empresa" href="https://wa.me/5542999829019" target="_blank" rel="noopener">
-          <img src="img/empresas.webp" alt="Salão com mesas montadas e luz quente para evento" loading="lazy">
+          <img src="img/empresas.webp" width="1280" height="960" alt="Salão com mesas montadas e luz quente para evento" loading="lazy">
           <div><h3>Empresas</h3><p>Confraternizações de fim de ano, eventos e integração de equipes.</p><span class="more">Consultar datas →</span></div>
         </a>
         <a class="ev d js-wa" data-msg="Festa temática" href="https://wa.me/5542999829019" target="_blank" rel="noopener">
-          <img src="img/junina.webp" alt="Salão decorado para festa junina" loading="lazy">
+          <img src="img/junina.webp" width="1205" height="908" alt="Salão decorado para festa junina" loading="lazy">
           <div><h3>Festas temáticas</h3><p>Arraiá, aniversários e encontros de família com o dia inteiro ao ar livre.</p><span class="more">Consultar datas →</span></div>
         </a>
         <a class="ev e js-wa" data-msg="Retiro ou encontro de igreja" href="https://wa.me/5542999829019" target="_blank" rel="noopener">
-          <img src="img/camping.webp" alt="Barracas de acampamento montadas no gramado da chácara" loading="lazy">
+          <img src="img/camping.webp" width="1600" height="1200" alt="Barracas de acampamento montadas no gramado da chácara" loading="lazy">
           <div><h3>Retiros e igrejas</h3><p>Apartamentos, gramado para barracas e muito verde para encontros, retiros e acampamentos.</p><span class="more">Consultar datas →</span></div>
         </a>
       </div>
@@ -446,8 +446,8 @@ section{padding-block:clamp(72px,10vw,136px)}
       <div class="list">
         <article class="space">
           <div class="space-media">
-            <img src="img/salao-3.webp" alt="Salão de festas com mesas e cadeiras de madeira" loading="lazy">
-            <img src="img/salao.webp" alt="Salão decorado com flores para casamento" loading="lazy">
+            <img src="img/salao-3.webp" width="1440" height="1440" alt="Salão de festas com mesas e cadeiras de madeira" loading="lazy">
+            <img src="img/salao.webp" width="720" height="720" alt="Salão decorado com flores para casamento" loading="lazy">
           </div>
           <div class="space-text">
             <span class="num">I.</span>
@@ -458,8 +458,8 @@ section{padding-block:clamp(72px,10vw,136px)}
         </article>
         <article class="space">
           <div class="space-media">
-            <img src="img/g-cerimonia.webp" alt="Convidados assistindo a uma cerimônia no jardim" loading="lazy">
-            <img src="img/corredor.webp" alt="Corredor de cerimônia montado no gramado" loading="lazy">
+            <img src="img/g-cerimonia.webp" width="1440" height="1440" alt="Convidados assistindo a uma cerimônia no jardim" loading="lazy">
+            <img src="img/corredor.webp" width="622" height="778" alt="Corredor de cerimônia montado no gramado" loading="lazy">
           </div>
           <div class="space-text">
             <span class="num">II.</span>
@@ -470,8 +470,8 @@ section{padding-block:clamp(72px,10vw,136px)}
         </article>
         <article class="space">
           <div class="space-media">
-            <img src="img/casa-piscina.webp" alt="Piscina e casa de acomodações ao amanhecer" loading="lazy">
-            <img src="img/piscina-casa-2.webp" alt="Piscina com a casa de hóspedes ao fundo" loading="lazy">
+            <img src="img/casa-piscina.webp" width="1200" height="1200" alt="Piscina e casa de acomodações ao amanhecer" loading="lazy">
+            <img src="img/piscina-casa-2.webp" width="720" height="720" alt="Piscina com a casa de hóspedes ao fundo" loading="lazy">
           </div>
           <div class="space-text">
             <span class="num">III.</span>
@@ -482,8 +482,8 @@ section{padding-block:clamp(72px,10vw,136px)}
         </article>
         <article class="space">
           <div class="space-media">
-            <img src="img/varanda.webp" alt="Varanda com cortinas e plantas suspensas" loading="lazy">
-            <img src="img/fogo-de-chao.webp" alt="Costela assando no fogo de chão" loading="lazy">
+            <img src="img/varanda.webp" width="1440" height="1440" alt="Varanda com cortinas e plantas suspensas" loading="lazy">
+            <img src="img/fogo-de-chao.webp" width="720" height="720" alt="Costela assando no fogo de chão" loading="lazy">
           </div>
           <div class="space-text">
             <span class="num">IV.</span>
@@ -494,8 +494,8 @@ section{padding-block:clamp(72px,10vw,136px)}
         </article>
         <article class="space">
           <div class="space-media">
-            <img src="img/lazer-camping.webp" alt="Barracas de camping no gramado entre as árvores" loading="lazy">
-            <img src="img/lazer-tanque.webp" alt="Tanque de peixes cercado de árvores" loading="lazy">
+            <img src="img/lazer-camping.webp" width="1600" height="1200" alt="Barracas de camping no gramado entre as árvores" loading="lazy">
+            <img src="img/lazer-tanque.webp" width="1200" height="1600" alt="Tanque de peixes cercado de árvores" loading="lazy">
           </div>
           <div class="space-text">
             <span class="num">V.</span>
@@ -509,7 +509,7 @@ section{padding-block:clamp(72px,10vw,136px)}
   </section>
 
   <section class="band" aria-label="Depoimento">
-    <img src="img/noiva-carro.webp" alt="Noiva chegando em carro antigo" loading="lazy">
+    <img src="img/noiva-carro.webp" width="1280" height="960" alt="Noiva chegando em carro antigo" loading="lazy">
     <div class="wrap">
       <blockquote>“Cada detalhe foi pensado com tanto cuidado que nosso casamento se tornou um dia verdadeiramente mágico.”<cite>Douglas · casamento na chácara</cite></blockquote>
     </div>
@@ -522,31 +522,31 @@ section{padding-block:clamp(72px,10vw,136px)}
         <p class="lead">Fotos reais de casamentos, aniversários e confraternizações na Canto do Dêga. Toque em uma foto para ampliar.</p>
       </div>
       <div class="g-grid" id="grid">
-        <button type="button"><img src="img/g-beijo.webp" alt="Noivos se beijando no altar sob as árvores" loading="lazy"></button>
-        <button type="button"><img src="img/g-chuva-papel.webp" alt="Entrada dos noivos com chuva de papel" loading="lazy"></button>
-        <button type="button"><img src="img/g-pista.webp" alt="Pista de dança cheia de convidados" loading="lazy"></button>
-        <button type="button"><img src="img/g-noivos.webp" alt="Noivos caminhando no jardim" loading="lazy"></button>
-        <button type="button"><img src="img/g-mesa-doces.webp" alt="Mesa de doces e bolo decorada com flores" loading="lazy"></button>
-        <button type="button"><img src="img/g-votos.webp" alt="Noivos fazendo os votos no jardim" loading="lazy"></button>
-        <button type="button"><img src="img/g-padrinhos.webp" alt="Padrinhos jogando o noivo para o alto" loading="lazy"></button>
-        <button type="button"><img src="img/g-piscina-decor.webp" alt="Piscina decorada com guarda-chuvas e flores" loading="lazy"></button>
-        <button type="button"><img src="img/g-mesa.webp" alt="Noivos na mesa do bolo" loading="lazy"></button>
-        <button type="button"><img src="img/carro-antigo.webp" alt="Carro antigo estacionado no gramado ao entardecer" loading="lazy"></button>
-        <button type="button"><img src="img/g-bolo.webp" alt="Noivos cortando o bolo" loading="lazy"></button>
-        <button type="button"><img src="img/salao-2.webp" alt="Salão iluminado com mesas montadas" loading="lazy"></button>
-        <button type="button"><img src="img/g-noivos-caminhao.webp" alt="Noivos caminhando com balões de coração" loading="lazy"></button>
-        <button type="button"><img src="img/piscina-2.webp" alt="Convidados na beira da piscina" loading="lazy"></button>
-        <button type="button"><img src="img/n-passarela.webp" alt="Passarela de madeira para a cerimônia, com flores vermelhas" loading="lazy"></button>
-        <button type="button"><img src="img/n-buffet.webp" alt="Mesa de buffet decorada com flores e luminárias de palha" loading="lazy"></button>
-        <button type="button"><img src="img/n-cerimonia-bosque.webp" alt="Bancos de madeira para cerimônia sob as árvores" loading="lazy"></button>
-        <button type="button"><img src="img/n-piscina-sol.webp" alt="Piscina em dia de sol" loading="lazy"></button>
-        <button type="button"><img src="img/n-arco-girassol.webp" alt="Arco de cerimônia com girassóis e tecido branco" loading="lazy"></button>
-        <button type="button"><img src="img/n-salao-verde.webp" alt="Salão montado com mesas redondas e flores" loading="lazy"></button>
-        <button type="button"><img src="img/n-ipe.webp" alt="Ipê amarelo florido no gramado" loading="lazy"></button>
-        <button type="button"><img src="img/n-mesa-posta.webp" alt="Mesa de madeira posta para o jantar" loading="lazy"></button>
-        <button type="button"><img src="img/n-entardecer-lago.webp" alt="Sol entre as árvores à beira do lago" loading="lazy"></button>
-        <button type="button"><img src="img/n-playground.webp" alt="Brinquedos para as crianças no gramado" loading="lazy"></button>
-        <button type="button"><img src="img/n-arco-iris.webp" alt="Arco-íris sobre o gramado da chácara" loading="lazy"></button>
+        <button type="button"><img src="img/g-beijo.webp" width="1440" height="1440" alt="Noivos se beijando no altar sob as árvores" loading="lazy"></button>
+        <button type="button"><img src="img/g-chuva-papel.webp" width="853" height="853" alt="Entrada dos noivos com chuva de papel" loading="lazy"></button>
+        <button type="button"><img src="img/g-pista.webp" width="1079" height="719" alt="Pista de dança cheia de convidados" loading="lazy"></button>
+        <button type="button"><img src="img/g-noivos.webp" width="854" height="854" alt="Noivos caminhando no jardim" loading="lazy"></button>
+        <button type="button"><img src="img/g-mesa-doces.webp" width="1280" height="960" alt="Mesa de doces e bolo decorada com flores" loading="lazy"></button>
+        <button type="button"><img src="img/g-votos.webp" width="1440" height="1440" alt="Noivos fazendo os votos no jardim" loading="lazy"></button>
+        <button type="button"><img src="img/g-padrinhos.webp" width="854" height="854" alt="Padrinhos jogando o noivo para o alto" loading="lazy"></button>
+        <button type="button"><img src="img/g-piscina-decor.webp" width="1440" height="1080" alt="Piscina decorada com guarda-chuvas e flores" loading="lazy"></button>
+        <button type="button"><img src="img/g-mesa.webp" width="854" height="854" alt="Noivos na mesa do bolo" loading="lazy"></button>
+        <button type="button"><img src="img/carro-antigo.webp" width="1440" height="1080" alt="Carro antigo estacionado no gramado ao entardecer" loading="lazy"></button>
+        <button type="button"><img src="img/g-bolo.webp" width="1079" height="719" alt="Noivos cortando o bolo" loading="lazy"></button>
+        <button type="button"><img src="img/salao-2.webp" width="854" height="854" alt="Salão iluminado com mesas montadas" loading="lazy"></button>
+        <button type="button"><img src="img/g-noivos-caminhao.webp" width="854" height="854" alt="Noivos caminhando com balões de coração" loading="lazy"></button>
+        <button type="button"><img src="img/piscina-2.webp" width="1440" height="1440" alt="Convidados na beira da piscina" loading="lazy"></button>
+        <button type="button"><img src="img/n-passarela.webp" width="1280" height="960" alt="Passarela de madeira para a cerimônia, com flores vermelhas" loading="lazy"></button>
+        <button type="button"><img src="img/n-buffet.webp" width="1600" height="1200" alt="Mesa de buffet decorada com flores e luminárias de palha" loading="lazy"></button>
+        <button type="button"><img src="img/n-cerimonia-bosque.webp" width="1200" height="1600" alt="Bancos de madeira para cerimônia sob as árvores" loading="lazy"></button>
+        <button type="button"><img src="img/n-piscina-sol.webp" width="1600" height="1200" alt="Piscina em dia de sol" loading="lazy"></button>
+        <button type="button"><img src="img/n-arco-girassol.webp" width="1200" height="1600" alt="Arco de cerimônia com girassóis e tecido branco" loading="lazy"></button>
+        <button type="button"><img src="img/n-salao-verde.webp" width="1600" height="1200" alt="Salão montado com mesas redondas e flores" loading="lazy"></button>
+        <button type="button"><img src="img/n-ipe.webp" width="1200" height="1600" alt="Ipê amarelo florido no gramado" loading="lazy"></button>
+        <button type="button"><img src="img/n-mesa-posta.webp" width="1200" height="1600" alt="Mesa de madeira posta para o jantar" loading="lazy"></button>
+        <button type="button"><img src="img/n-entardecer-lago.webp" width="1200" height="1600" alt="Sol entre as árvores à beira do lago" loading="lazy"></button>
+        <button type="button"><img src="img/n-playground.webp" width="1600" height="1200" alt="Brinquedos para as crianças no gramado" loading="lazy"></button>
+        <button type="button"><img src="img/n-arco-iris.webp" width="1600" height="1200" alt="Arco-íris sobre o gramado da chácara" loading="lazy"></button>
       </div>
       <div class="g-foot">
         <span class="it" style="font-size:1.3rem;color:var(--on-dark-muted)">E muitas outras histórias no Instagram.</span>
@@ -560,7 +560,7 @@ section{padding-block:clamp(72px,10vw,136px)}
       <div class="sec-head"><span class="kicker">Avaliações</span><h2 class="h2">Quem celebrou aqui, <em>recomenda</em></h2></div>
       <div class="r-top">
         <div class="score">
-          <b>4,7</b><span class="stars" aria-label="5 estrelas">★★★★★</span><span>66 avaliações no Google</span>
+          <b>4,7</b><span class="stars" aria-label="5 estrelas">★★★★★</span><span>nota média no Google</span>
           <a href="https://maps.app.goo.gl/Kh5mNGTSuzv8zX2eA" target="_blank" rel="noopener">Ler todas no Google</a>
         </div>
         <blockquote class="feature">“Desde o primeiro contato, a Sandra nos acolheu com tanta atenção e carinho que nos sentimos completamente seguros para organizar cada detalhe do nosso dia. A estrutura é simplesmente maravilhosa: espaços amplos, bem cuidados e cheios de charme.”<footer>Douglas Tonegawa · Casamento</footer></blockquote>
@@ -604,7 +604,7 @@ section{padding-block:clamp(72px,10vw,136px)}
   <section class="where" id="localizacao">
     <div class="where-grid">
       <div class="where-media">
-        <img src="img/aerea.webp" alt="Vista aérea da chácara com salão, piscina e área verde" loading="lazy">
+        <img src="img/aerea.webp" width="1347" height="1060" alt="Vista aérea da chácara com salão, piscina e área verde" loading="lazy">
         <span>Vista aérea da chácara</span>
       </div>
       <div class="where-text">
@@ -632,6 +632,9 @@ section{padding-block:clamp(72px,10vw,136px)}
         <details><summary>Os convidados podem dormir na chácara?</summary><p>Sim, a chácara tem 10 apartamentos para noivos e convidados. Consulte a disponibilidade para a sua data.</p></details>
         <details><summary>Posso visitar antes de fechar?</summary><p>Pode e deve. Chame no WhatsApp e agende um horário para conhecer o espaço com calma.</p></details>
         <details><summary>Tem estacionamento?</summary><p>Sim, estacionamento amplo dentro da chácara.</p></details>
+        <details><summary>Que tipos de evento a chácara recebe?</summary><p>Casamentos, festas de 15 anos, aniversários, confraternizações de empresas, festas temáticas, retiros e encontros de igreja.</p></details>
+        <details><summary>Onde fica a Chácara Canto do Dêga?</summary><p>Na R. Doutor Washington Subtil Chueire, 755, no Jardim Carvalho, em Ponta Grossa – PR, perto do centro da cidade.</p></details>
+        <details><summary>A chácara recebe retiros e acampamentos?</summary><p>Sim. Há apartamentos, gramado para barracas e muito verde para encontros, retiros e acampamentos de igrejas e grupos.</p></details>
       </div>
     </div>
   </section>
